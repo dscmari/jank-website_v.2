@@ -224,6 +224,29 @@ h6 span {
   padding-bottom: 1rem;
 }
 
+
+
+.sanity-container li {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.sanity-container li a {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+
+
+
+
+
+
+
 @media (min-width: 1900px) {
   .sub-absolute-image {
     margin-top: 20rem;
