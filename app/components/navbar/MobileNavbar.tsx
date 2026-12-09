@@ -99,14 +99,14 @@ export default function Navbar({ className }: Props) {
                       >
                         <Link href="/geo-berater/">ChatGPT GEO</Link>
                       </div>
-                      <div
+                      {/* <div
                         className="pb-1 text-neutral-400 border-b-2 border-slate-200"
                         onClick={() => setIsMenuOpen((prev) => !prev)}
                       >
                         <Link href="/geo-berater/chatgpt-ads-berater/">
                           ChatGPT Ads
                         </Link>
-                      </div>
+                      </div> */}
                       <div
                         className="pb-1 border-b-2 border-slate-200"
                         onClick={() => setIsMenuOpen((prev) => !prev)}

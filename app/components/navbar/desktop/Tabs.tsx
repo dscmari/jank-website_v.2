@@ -37,11 +37,11 @@ const Tabs = () => {
       Component: NavReferences,
       link: "/referenzen/",
     },
-    {
-      title: "ChatGPT Ads",
-      Component: NavReferences,
-      link: "https://www.jankroesche.de/chatgpt-ads-agentur/",
-    },
+    // {
+    //   title: "ChatGPT Ads",
+    //   Component: NavReferences,
+    //   link: "https://www.jankroesche.de/chatgpt-ads-agentur/",
+    // },
     {
       title: "Workshops",
       Component: NavWorkshops,

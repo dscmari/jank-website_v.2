@@ -145,7 +145,7 @@ export default function Home() {
         circles={processCircles}
       />
       <Contact className="p-8 mt-24 lg:mt-0" />
-      <section className="md:px-16 pt-24 lg:gap-12 lg:p-32 lg:py-32 2xl:gap-32 2xl:justify-center">
+      {/* <section className="md:px-16 pt-24 lg:gap-12 lg:p-32 lg:py-32 2xl:gap-32 2xl:justify-center">
         <div className="px-4 md:px-0 flex flex-col items-start gap-8">
           <InfoBtn content="ChatGPT Ads" className="dark:bg-darkmode-blue" />
           <div className="w-full flex flex-col gap-8 lg:gap-0 lg:flex-row justify-between">
@@ -230,7 +230,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
       <section className="flex flex-col 2xl:flex-row 2xl:items-center md:px-16 pt-24 lg:gap-12 lg:p-32 lg:py-32 2xl:gap-32 2xl:justify-center">
         <div className="flex-1 flex flex-col px-4 md:px-0">
           <h1>GEO Konferenz im Allgäu</h1>
