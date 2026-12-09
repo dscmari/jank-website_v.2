@@ -264,7 +264,7 @@ export default function GEOBerater() {
           </p>
         </div>
       </section>
-      <section className="mt-24 lg:px-32 lg:mt-32">
+      {/* <section className="mt-24 lg:px-32 lg:mt-32">
         <div className="lg:max-w-2/3 px-4 lg:px-0">
           <h1 className="text-center lg:text-start tracking-wide">
             Es ärgert Dich, dass Du{" "}
@@ -289,7 +289,7 @@ export default function GEOBerater() {
           </p>
         </div>
         <WebsiteCheck isGeo={true} className="mt-12" />
-      </section>
+      </section> */}
       <section className="mx-4 mt-24 lg:mx-32 lg:mt-32">
         <div className="lg:max-w-2/3">
           <h1 className="tracking-wide text-center lg:text-start mb-4 lg:mb-0">

@@ -451,7 +451,7 @@ export default function Home() {
       <div className="hidden lg:block">
         <Contact className="p-8 mt-24 lg:mt-0 lg:mx-32" />
       </div>
-      <WebsiteCheck className="mt-32 lg:max-w-[1500px] lg:mx-auto" />
+      {/* <WebsiteCheck className="mt-32 lg:max-w-[1500px] lg:mx-auto" /> */}
       <section className="py-24 lg:py-32 lg:mt-32 flex flex-col item-center bg-custom-white">
         <div className="px-4 md:px-16 lg:px-32 ">
           <h1 className="text-center">
