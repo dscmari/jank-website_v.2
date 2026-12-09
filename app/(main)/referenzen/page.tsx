@@ -33,7 +33,7 @@ export default function page() {
             key={index}
             className="bg-custom-white p-4 mx-4 lg:mx-0 lg:p-12 rounded-xl dark"
           >
-            {index === 0 ? (
+         
               <div className="xl:flex flex-row gap-16">
                 {" "}
                 <div className="flex-1 flex flex-col">
@@ -79,7 +79,7 @@ export default function page() {
                           {s.subtext}
                         </p>
                         <div className="mt-4 font-normal text-base">
-                          <span className="pr-4">Leistungen:</span>
+                          <span className="pr-2">Leistungen:</span>
                           {s.services?.map((service, index) => (
                             <React.Fragment key={index}>
                               <a href={service.link} target="_blank" className="font-semibold underline">
@@ -128,65 +128,7 @@ export default function page() {
                   )}
                 </div>
               </div>
-            ) : (
-              <div>
-                {" "}
-                <div className="flex-1 flex flex-col ">
-                  <div className="flex flex-col items-start gap-4">
-                    <div className="grid grid-cols-2 md:grid-cols-4  gap-4">
-                      <span className="text-white bg-custom-red font-semibold tracking-tight py-2 px-4 rounded-lg">
-                        Referenz
-                      </span>
-                      {s.services?.map((service, index) => (
-                        <a
-                          key={index}
-                          href={service.link}
-                          className="text-white bg-custom-red font-semibold tracking-tight py-2 px-4 rounded-lg"
-                        >
-                          {service.text}
-                        </a>
-                      ))}
-                    </div>
-
-                    <span className="font-semibold tracking-tight">
-                      {s.company}
-                    </span>
-                  </div>
-                  <h2 className="text-xl font-semibold tracking-wide mt-8 mb-4">
-                    {s.title}
-                  </h2>
-                  <p>{s.text}</p>
-                  <div className="flex flex-col gap-4 mt-8 lg:mt-12 lg:pl-4 lg:text-xl font-semibold">
-                    <div className="flex items-center gap-4">
-                      <GoDiamond
-                        color="rgb(231,0,53)"
-                        className="h-4 flex-shrink-0"
-                      />
-                      <span>{s.googleResults}</span>
-                    </div>
-                    <div className="flex items-center gap-4">
-                      <GoDiamond
-                        color="rgb(231,0,53)"
-                        className="h-4 flex-shrink-0"
-                      />
-                      <span>{s.aiResults}</span>
-                    </div>
-                  </div>
-                  <p className="mt-8 lg:mt-12">{s.subtext}</p>
-                </div>
-                <div className="mt-12 lg:mt-0 xl:min-w-1/3">
-                  {s.image && (
-                    <Image
-                      src={s.image}
-                      style={{ width: "600px" }}
-                      alt="Screenshot einer ChatGPT- oder Googlesuche"
-                      height={300}
-                      width={500}
-                    />
-                  )}
-                </div>
-              </div>
-            )}
+            
           </section>
         ))}
       </div>
