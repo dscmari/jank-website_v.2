@@ -50,7 +50,7 @@ const references = [
     services: [
       { text: "Google SEO", link: "/seo-berater/" },
       { text: "ChatGPT GEO", link: "/geo-berater/" },
-      { text: "ChatGPT Ads", link: "/chatgpt-ads-berater/" },
+      { text: "ChatGPT Ads", link: "/geo-berater/chatgpt-ads-berater/" },
     ],
     title: `Platz 1 Ranking bei Google für den Suchbegriff „Familienhotel Schwabing“`,
     text: `Seit mehreren Jahren optimieren wir die Website des Stadthotels „Schwabinger Wahrheit“ aus München mit dem Ziel, das Hotel bei Google ganz oben zu positionieren, um mehr Hotelgäste zu gewinnen. Das Hotel rankt durch die Optimierungen für viele wichtige Suchbegriffe auf Platz 1 bei Google.`,
