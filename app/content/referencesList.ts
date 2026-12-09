@@ -1,8 +1,8 @@
 const references = [
   {
     services: [
-      { text: "ChatGPT GEO", link: "/geo-berater/" },
-      { text: "Google SEO", link: "/seo-berater/" },
+      { text: "GEO", link: "/geo-berater/" },
+      { text: "SEO", link: "/seo-berater/" },
     ],
     title: `Platz 1 Zitierung bei ChatGPT`,
     text: `Die Huber Präzisionstechnik GmbH ist Spezialist für Präzisionsteile nach Maß. Anfang des Jahres wurde der Relaunch der neuen Seite durchgeführt. SEO-technisch haben wir die wichtigen Keywords recherchiert und eine SEO-konforme Website-Struktur geplant und skizziert. Die Resultate bei Google und ChatGPT können sich sehen lassen.`,

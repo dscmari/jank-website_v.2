@@ -4,6 +4,7 @@ import referencesList from "@/app/content/referencesList";
 import Breadcrumbs from "@/app/components/Breadcrumps";
 import { Metadata } from "next";
 import { div } from "framer-motion/client";
+import React from "react";
 
 export const metadata: Metadata = {
   title: "Referenzen von Jan Krösche | SEO – GEO – Google Ads",
@@ -74,26 +75,33 @@ export default function page() {
                           />
                           <span className="font-bold">{s.aiResults}</span>
                         </div>
-                        <p className="mt-8 lg:mt-12 font-normal text-base">{s.subtext}</p>
-                        <p className="mt-4 font-normal text-base">
-                          Leistungen: <span className="font-bold">SEO</span> und{" "}
-                          <span className="font-bold">GEO</span>{" "}
+                        <p className="mt-8 lg:mt-12 font-normal text-base">
+                          {s.subtext}
                         </p>
+                        <div className="mt-4 font-normal text-base">
+                          <span className="pr-4">Leistungen:</span>
+                          {s.services?.map((service, index) => (
+                            <React.Fragment key={index}>
+                              <a href={service.link} target="_blank" className="font-semibold underline">
+                                {service.text}
+                              </a>
+                              {index < s.services.length - 1 ? ", " : ""}
+                            </React.Fragment>
+                          ))}
+                        </div>
                       </div>
                     </div>
                     <div className="hidden md:block xl:hidden flex-1">
-             {s.image && (
-                      <Image
-                        src={s.image}
-                   
-                        alt="Screenshot einer ChatGPT- oder Googlesuche"
-                        height={200}
-                        width={400}
-                        className=" max-w-[400px]"
-                      />
-                    )}
+                      {s.image && (
+                        <Image
+                          src={s.image}
+                          alt="Screenshot einer ChatGPT- oder Googlesuche"
+                          height={200}
+                          width={400}
+                          className=" max-w-[400px]"
+                        />
+                      )}
                     </div>
-       
                   </div>
 
                   {s.logo && (
