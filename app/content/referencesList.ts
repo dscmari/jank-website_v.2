@@ -12,6 +12,7 @@ const references = [
     subtext:
       "Die Firma ist durch unsere fortlaufende SEO- und GEO-Betreuung endlich sichtbar und kann von Neukunden besser gefunden werden",
     image: "/images/screenshots/reference_21.png",
+    logo: "/images/logos/huber-praezisionstechnik-l.svg"
   },
   {
     services: [
