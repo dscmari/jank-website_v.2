@@ -16,11 +16,11 @@ const NavServices = () => {
           <Link href="/geo-berater/" className="font-bold text-lg hover:underline">
             ChatGPT GEO
           </Link>
-          {/* <Link
+           <Link
             href="/geo-berater/chatgpt-ads-berater/"
           className="font-bold text-lg hover:underline">
             ChatGPT Ads
-          </Link> */}
+          </Link> 
           <Link href="/microsoft-ads-berater/" className="font-bold text-lg hover:underline">
             Microsoft Ads
           </Link>
